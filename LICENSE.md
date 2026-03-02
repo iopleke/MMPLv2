@@ -1,10 +1,8 @@
-Minecraft Mod Public License
-============================
+# Minecraft Mod Public License
 
 Version 2.0.3
 
-0. Definitions
---------------
+## 0. Definitions
 
 **Game**: Computer software which provides diversion or amusement. Often a form of play. 
 
@@ -34,8 +32,7 @@ Version 2.0.3
 
 **Distributor**: Anyone who distributes the compiled mod.
 
-1. Scope
---------
+## 1. Scope
 
 The present license is granted to any User of the Mod.
 
@@ -43,8 +40,7 @@ The User is expected to comply with any Game End User License Agreement (EULA) a
 
 This license is separate from the license of any Mod it depends on and does not invalidate any license requirement of the dependency.
 
-2. Liability
---------
+## 2. Liability
 
 The User accepts the following liability:
  - The Mod is provided 'as is' with no warranties, implied or otherwise.
@@ -55,20 +51,17 @@ The User accepts the following liability:
  - The User is liable for any and all damages resulting from the use or misuse of the Mod.
  - The Author may not be held responsible for the incompetency or sadism of a Modpack Creator.
 
-3. Right to use
---------
+## 3. Right to use
 
 The User is allowed to install the Mod and play without restriction.  
 The User may not limit access to the Mod in any way, except as provided by the Game.  
 
-4. Right to examine
---------
+## 4. Right to examine
 
 The User may decompile compiled binaries of the Mod.  
 The User may examine the Mod's source code.
 
-5. Right to distribute
---------
+## 5. Right to distribute
 
 The Author reserves the right to distribute the Mod.  
 The Author may designate a person or organization as a Distributor.  
@@ -77,8 +70,7 @@ The Author may require that a Distributor provides a direct link to the Codebase
 The User may not distribute the Mod without being granted distribution rights from the Author.  
 The Author may revoke distribution rights from any Distributor.  
 
-6. Right to contribute
---------
+## 6. Right to contribute
 
 The User may "fork" the Codebase.  
 The User may compile the Codebase.  
@@ -88,8 +80,7 @@ The User renounces all rights to their contribution except as specified under th
 The User retains the right to re-use code they've written.  
 The Author may specify a Contributor License Agreement allowing a Contributor to retain some or all rights.  
 
-7. Right to derive
---------
+## 7. Right to derive
 
 The User may create Derivative(s) based on the Mod.  
 A Derivative must contain changes which a reasonably informed person would consider significant.  
@@ -99,36 +90,32 @@ The User may distribute a Derivative if the following conditions are met:
  - The Derivative provides credit to the Author.
  - The Derivative complies with the Mod license.
 
-8. Right to Assets
---------
+## 8. Right to Assets
+
 Unless otherwise specified, Assets are considered a part of the Mod.  
 Unless otherwise specified, Assets are governed by the same rights as the Mod.  
 The Author may specify categorical exceptions to Asset licensing.  
 The Author may specify exact or Codebase path exceptions to Asset licensing.  
 The Author may include Assets licensed under different licenses.  
 
-9. Right to distribute addons
---------
+## 9. Right to distribute addons
 
 The User may develop non-Derivative Addons.  
 An Addon may include the Mod API without being considered a Derivative.  
 The Addon may be distributed under a different license.  
 
-10. Right to create Modpack(s)
---------
+## 10. Right to create Modpack(s)
 
 The User may create Modpack(s) which include the Mod.  
 A Modpack Creator is granted the right to distribute the Mod as part of a Modpack.  
 
 Modpacks containing the Mod may not be used to generate revenue unless specifically granted this right by the Author.  
 
-11. Author responsibilities
---------
+## 11. Author responsibilities
 
 The Author must make the Mod source freely and publicly available.  
 
-12. Author rights
---------
+## 12. Author rights
 
 The Author may grant a User the status of Contributor or Author.  
 The Author retains the right to the Mod name.  
